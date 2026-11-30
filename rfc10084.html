@@ -23,14 +23,14 @@ users, application developers, and network operators.
 <meta content="10084" name="rfc.number">
 <!-- Generator version information:
   xml2rfc 3.35.0
-    Python 3.14.3
+    Python 3.14.10
     ConfigArgParse 1.9.0
     google-i18n-address 3.1.1
     intervaltree 3.2.1
     Jinja2 3.1.6
     lxml 6.1.3
     natsort 8.4.0
-    platformdirs 4.13.7
+    platformdirs 4.13.6
     pycountry 26.2.16
     PyYAML 6.0.3
     requests 2.34.2
@@ -1226,9 +1226,9 @@ li > p:last-of-type:only-child {
 }
 </style>
 <link href="rfc-local.css" rel="stylesheet" type="text/css">
-<link href="https://dx.doi.org/10.17487/rfc10084" rel="alternate">
+<link href="https://datatracker.ietf.org/doc/draft-ietf-ippm-qoo-11" rel="prev">
+  <link href="https://dx.doi.org/10.17487/rfc10084" rel="alternate">
   <link href="urn:issn:2070-1721" rel="alternate">
-  <link href="https://datatracker.ietf.org/doc/draft-ietf-ippm-qoo-latest" rel="prev">
   </head>
 <body class="xml2rfc">
 <script src="https://www.rfc-editor.org/js/metadata.min.js"></script>
@@ -1728,7 +1728,7 @@ statistical meanings and are not interchangeable <span>[<a href="#ISO5725-1" cla
 <p id="section-2.1-2">Using latency distributions to measure network quality has been proposed by various researchers and practitioners (e.g., <span>[<a href="#Kelly" class="cite xref">Kelly</a>]</span>, <span>[<a href="#RFC6049" class="cite xref">RFC6049</a>]</span>, and <span>[<a href="#RFC8239" class="cite xref">RFC8239</a>]</span>).
 Quality Attenuation uses a latency distribution as the basis for an Improper Random Variable (IRV).
 The cumulative distribution function of the IRV captures the likelihood that a packet "completes" within any given time, e.g., that it is received at the destination when one-way latency is assessed.
-The IRV incorporates packet loss by treating lost packets as infinite latency (or too late to be of use, i.e., not arriving within an application‑specific time threshold), similar to the One-Way Loss Metric for IP Performance Metrics (IPPM) <span>[<a href="#RFC7680" class="cite xref">RFC7680</a>]</span>, which defines packet loss as packets that fail to arrive within a specified time threshold.
+The IRV incorporates packet loss by treating lost packets as infinite latency (or too late to be of use, i.e., not arriving within an application-specific time threshold), similar to the One-Way Loss Metric for IP Performance Metrics (IPPM) <span>[<a href="#RFC7680" class="cite xref">RFC7680</a>]</span>, which defines packet loss as packets that fail to arrive within a specified time threshold.
 The "intangible mass" of the IRV represents the probability that a packet never completes within any useful time (i.e., is lost or arrives too late).<a href="#section-2.1-2" class="pilcrow">¶</a></p>
 <p id="section-2.1-3">Quality Attenuation enables spatial composition <span>[<a href="#RFC6049" class="cite xref">RFC6049</a>]</span> of network segments, as two distributions can be composed using convolution.
 Measurements from different network segments can be combined to derive end-to-end quality assessments, or end-to-end measurements can be decomposed to isolate the contribution of individual segments.
@@ -1806,7 +1806,7 @@ testing <span>[<a href="#RFC7799" class="cite xref">RFC7799</a>]</span>. The act
 network technology independent, meaning it can be gathered in an end-user
 application, within some network equipment, or anywhere in between. Passive
 methods rely on observing and time-stamping packets traversing the network.
-Examples of this include TCP SYN and SYN/ACK packets (<span><a href="https://www.rfc-editor.org/rfc/rfc8517#section-2.2" class="relref">Section 2.2</a> of [<a href="#RFC8517" class="cite xref">RFC8517</a>]</span>) and
+Examples of this include TCP SYN and SYN/ACK packets (<span><a href="https://rfc-editor.org/rfc/rfc8517#section-2.2" class="relref">Section 2.2</a> of [<a href="#RFC8517" class="cite xref">RFC8517</a>]</span>) and
 the QUIC spin bit <span>[<a href="#RFC9000" class="cite xref">RFC9000</a>]</span> <span>[<a href="#RFC9312" class="cite xref">RFC9312</a>]</span>.
 Similar considerations apply to packet loss measurements, while throughput measurements usually involve active testing.<a href="#section-3.1-1" class="pilcrow">¶</a></p>
 <p id="section-3.1-2">In addition to measurement approaches standardized in the Quality Attenuation framework <span>[<a href="#TR-452.1" class="cite xref">TR-452.1</a>]</span>, some relevant techniques are:<a href="#section-3.1-2" class="pilcrow">¶</a></p>
@@ -1825,7 +1825,7 @@ Similar considerations apply to packet loss measurements, while throughput measu
             <p id="section-3.1-3.4.1">Throughput tests with included latency measures <span>[<a href="#Throughputtest" class="cite xref">Throughputtest</a>]</span><a href="#section-3.1-3.4.1" class="pilcrow">¶</a></p>
 </li>
           <li class="normal" id="section-3.1-3.5">
-            <p id="section-3.1-3.5.1">DNS response latency measurements (<span><a href="https://www.rfc-editor.org/rfc/rfc8517#section-2.8" class="relref">Section 2.8</a> of [<a href="#RFC8517" class="cite xref">RFC8517</a>]</span>, <span>[<a href="#RFC8912" class="cite xref">RFC8912</a>]</span>)<a href="#section-3.1-3.5.1" class="pilcrow">¶</a></p>
+            <p id="section-3.1-3.5.1">DNS response latency measurements (<span><a href="https://rfc-editor.org/rfc/rfc8517#section-2.8" class="relref">Section 2.8</a> of [<a href="#RFC8517" class="cite xref">RFC8517</a>]</span>, <span>[<a href="#RFC8912" class="cite xref">RFC8912</a>]</span>)<a href="#section-3.1-3.5.1" class="pilcrow">¶</a></p>
 </li>
           <li class="normal" id="section-3.1-3.6">
             <p id="section-3.1-3.6.1">Passive TCP / QUIC handshake measurements <span>[<a href="#TCPHandshake" class="cite xref">TCPHandshake</a>]</span> <span>[<a href="#RFC9312" class="cite xref">RFC9312</a>]</span><a href="#section-3.1-3.6.1" class="pilcrow">¶</a></p>
@@ -1862,7 +1862,7 @@ Both active and passive methods can capture either state, although with differen
 Passive monitoring of production traffic usually reflects actual network load but may not always allow capturing heavily loaded conditions.
 Active measurements can target heavily loaded conditions by generating synthetic traffic equivalent to the application load alongside the probes, but capturing the actual or idle network conditions may not be possible depending on the footprint of the measurement method.<a href="#section-3.1.1-4" class="pilcrow">¶</a></p>
 <p id="section-3.1.1-5">Performing active measurements or generating artificial load can degrade the network under test or inadvertently enable denial-of-service (DoS) abuse <span>[<a href="#RFC2330" class="cite xref">RFC2330</a>]</span>.
-Hence, corresponding methodology needs to be designed to avoid significant impact, e.g., by only permitting authenticated measurements (<span><a href="https://www.rfc-editor.org/rfc/rfc4656#section-6.2" class="relref">Section 6.2</a> of [<a href="#RFC4656" class="cite xref">RFC4656</a>]</span>) or including rate limits and other safeguards against self-induced congestion (<span><a href="https://www.rfc-editor.org/rfc/rfc9946#section-4.2" class="relref">Section 4.2</a> of [<a href="#RFC9946" class="cite xref">RFC9946</a>]</span>).
+Hence, corresponding methodology needs to be designed to avoid significant impact, e.g., by only permitting authenticated measurements (<span><a href="https://rfc-editor.org/rfc/rfc4656#section-6.2" class="relref">Section 6.2</a> of [<a href="#RFC4656" class="cite xref">RFC4656</a>]</span>) or including rate limits and other safeguards against self-induced congestion (<span><a href="https://rfc-editor.org/rfc/rfc9946#section-4.2" class="relref">Section 4.2</a> of [<a href="#RFC9946" class="cite xref">RFC9946</a>]</span>).
 <a href="#dos-risks" class="auto internal xref">Section 6.3</a> provides additional mitigation strategies, mostly focusing on DoS.<a href="#section-3.1.1-5" class="pilcrow">¶</a></p>
 <p id="section-3.1.1-6">Internet forwarding paths can also shift on a variety of timescales due to routing changes, load balancing, or traffic engineering, meaning a measurement reflects the network's state only during the sampling period.
 Such factors need to be considered when conducting performance measurements.
@@ -2302,7 +2302,7 @@ The network performance requirement specifications provide another dimension of 
 <p id="section-4.2-2">A holistic use of QoO with a fine-grained attribution of per-segment contributions requires sharing the measured distributions and probabilities for the involved segments among all relevant stakeholders; this can be challenging across different operators or networks.
 However, even without sharing raw data across all networks of an end-to-end path, QoO remains valuable for analyzing and troubleshooting individual network segments.
 Operators can use QoO to assess specific segments within their own networks, and end users can gain insights into their own connectivity as long as their network providers support QoO.
-Hence, QoO is well-suited for incremental deployment (<span><a href="https://www.rfc-editor.org/rfc/rfc5218#section-2.1.2" class="relref">Section 2.1.2</a> of [<a href="#RFC5218" class="cite xref">RFC5218</a>]</span>).<a href="#section-4.2-2" class="pilcrow">¶</a></p>
+Hence, QoO is well-suited for incremental deployment (<span><a href="https://rfc-editor.org/rfc/rfc5218#section-2.1.2" class="relref">Section 2.1.2</a> of [<a href="#RFC5218" class="cite xref">RFC5218</a>]</span>).<a href="#section-4.2-2" class="pilcrow">¶</a></p>
 </section>
 </div>
 <div id="deployment-considerations">
